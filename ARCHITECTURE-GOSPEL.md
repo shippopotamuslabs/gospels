@@ -369,7 +369,7 @@ running, origin of the request.
                        application ports. Persistence is a subset of
                        this module, not a sibling.
 :app                 — shell + DI + presentation + entrypoints.
-:core:testing        — (optional) shared fakes, Turbine/Main-dispatcher
+:core:support:testing — (optional) shared fakes, Turbine/Main-dispatcher
                        utilities, golden-pattern helpers.
 ```
 
