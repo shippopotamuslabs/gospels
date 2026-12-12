@@ -352,7 +352,7 @@ Where the test lives follows what the unit under test owns:
 - **New outbound ports** — a new port ships its `Fake*Port` in the
   same change, living in the port-owning module's tests/fixtures
   (`:core:application` tests/fixtures) or the shared testing module
-  (`:core:testing`).
+  (`:core:support:testing`).
 
 In level terms (§2.1): policies and use cases are unit / small;
 adapters against real Room, DataStore, or device APIs are medium /
