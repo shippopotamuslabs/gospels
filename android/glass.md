@@ -1,0 +1,7 @@
+# Android glass
+
+Use Haze core with edge-to-edge layout (including Android 15+). Pin compatible versions locally. One `rememberHazeState` per screen. Mark scrolling content as `hazeSource`, chrome containers as `hazeChild`. Transparent Material containers expose the permanent effect. Never put blur directly behind body text. Zero scaffold insets only when handling system insets explicitly. Apply and consume inner padding once, account for status and gesture navigation and verify the last item clears the bottom bar.
+
+- Top: always glazed, including at rest, full width square edges, permanent 1dp bottom hairline in border-default at 40%. `ShippopotamusHazeTopBar`: 24dp blur (20–28), dark bg-base tint 65%, noise 0.5. Small 64dp, medium 112, hero 152. Theme titleLarge 22sp, icons 24dp, padding 16dp. Use pinned or enter-always nested scroll.
+- Bottom: always glass, square, borderless, no elevation. `ShippopotamusHazeBottomBar`: 20dp blur, dark surface-1 tint 75%, noise 0.5. Height 80dp (68 tight), 32dp accent-muted pill, icons 24dp, labelMedium 12sp, inactive text-tertiary and selected label text-primary. Preserve approved selected icon treatment; otherwise request review between primary and accent. Tune light tints independently; check contrast on actual composites.
+- `ShippopotamusHazeSheet`: Thick material and surface-3, no opaque scrim. Ordinary sheets retain palette scrim. Feed FAB blur 12dp; optional refractive hero chips use haze-glass. Cap blur at 28dp and avoid more than two children per frame. Both bars already spend that budget.

@@ -1,0 +1,7 @@
+# Android evidence
+
+Use JUnit Jupiter for local unit tests, descriptive backticks or `method_condition_result`. Use Turbine for Flow and StateFlow, the shared Main dispatcher extension, `runTest`, `StandardTestDispatcher` and explicit scheduler advancement. Join real work or inject test dispatchers; virtual delay cannot wait for real IO.
+
+Each new owned port ships one handwritten `Fake*Port` with seed, failure and clear controls in the owner's fixtures or shared testing module. Keep single-use fakes local and preview models beside presentation models. Test load-bearing fake behavior against adapter contracts. Never mock Android objects or owned ports. Wrap foreign APIs first. Only impractical third-party SDK or static platform seams permit MockK with file-level suppression and one-line justification. No `verify` or `coVerify` in ViewModel tests.
+
+Test policy with values, use cases with fakes for success, not attempted and denied, entrypoints for translation and real adapters for persistence and exception mapping. Assert ViewModel transitions and effects. Use Robolectric for JVM framework seams, not true end-to-end evidence. Add semantic `createComposeRule()` interaction tests for behavior changes with the compatible UI runner, independent of local Jupiter. Exercise system UI, WebView, unsupported APIs and pixel-sensitive rendering on device. Styling/preview-only edits need no new tests but must pass the full suite. Run targeted checks during iteration and full unit tasks for merge-sized or cross-module changes. Preserve stricter local gates.
