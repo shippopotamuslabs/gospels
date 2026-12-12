@@ -22,8 +22,7 @@ nothing is sent twice and no two series can disagree.
   Layer-scoped facades give each outer layer only the emit methods legal for it
   (presentation emits outcomes, never exception records). Scrubbing, consent, and
   sampling are applied inside the router. Emission facades are app-shell and platform
-  mechanisms owned by the boundary: not outbound ports, not use cases (this is the
-  stated reconciliation with ARCHITECTURE-GOSPEL §3.4 and §3.5, not an override).
+  mechanisms owned by the boundary: not outbound ports, not use cases.
 - **Correlation attributes** are shared across both stores: session, app version,
   hashed install id, trace id, stamped into Crashlytics custom keys and OTel
   attributes alike, so the two stores pivot into each other.
