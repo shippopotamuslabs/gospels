@@ -1,15 +1,14 @@
 # Optional Android recipes
 
-#### 6.3.1 ViewModel testing (JUnit 5 + Turbine + Fakes)
+## ViewModel testing (JUnit 5 + Turbine + Fakes)
 
-Construct the ViewModel directly with fakes (or use cases backed by
-fakes), register the Main dispatcher extension, and assert on the
+Construct the ViewModel with use cases backed by fakes, register the Main dispatcher extension, and assert on the
 `uiState` flow with Turbine: collect the initial state, invoke the
 user action, then `awaitItem()` through the loading state to the final
 state and assert on its content. State in, action, state out. No
 `verify`, no interaction counting.
 
-#### 6.3.2 Fakes over mocks
+## Fakes over mocks
 
 A mock programs expectations about how the code under test calls its
 collaborators, so it breaks when the internal call pattern changes
@@ -19,7 +18,7 @@ seed/failure toggles for the test to steer. Tests written against
 fakes survive refactors that keep behavior; tests written against
 mocks break on both.
 
-#### 6.3.3 Awaiting fire-and-forget persistence (`runTest` + `Dispatchers.IO`)
+## Awaiting fire-and-forget persistence (`runTest` + `Dispatchers.IO`)
 
 An infrastructure adapter that updates an in-memory cache synchronously but
 persists asynchronously — `scope.launch(Dispatchers.IO) { … }` —
