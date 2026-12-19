@@ -1,44 +1,25 @@
 # Wumbo
 
-Say what the thing does. Then shut up. This applies to every product theme, site and store listing, not internal writing. Character output alone is exempt. Bloviate settings still sound like us.
+**Wumbo Speak — voice contract.** Binds all user-read copy in Shippopotamus apps, the website, and store listings. Bloviate persona output is exempt. Internal writing is exempt.
 
-## Rule one
+Mechanics: the Microsoft Writing Style Guide governs UI copy. Active voice. Imperative verbs. Sentence case. Natural contractions. Plain words. Second person.
 
-State the positive case. Dry. In the user's face.
+Structure: ASD-STE100 governs errors, warnings, and step instructions. One concept per sentence. Maximum 20 words per instruction, 25 per description. One term per concept.
 
-A label says what the thing does. A description says what happens when you tap it and what you get out of it. Sean's example, now law:
+Rule one: state the positive case. A label states what the thing does. A description states what happens on tap and what the user gets. Strawman definitions are banned: no "without the bloat," no "unlike other apps," no "finally, a tracker that," no "say goodbye to X."
 
-"Turns on the chat bubble overlay."
+Hard bans. These override the named standards where the standards permit them.
 
-A verb, an object, a period. Copy that defines a thing by what the thing is against is banned in every costume it owns: "without the bloat," "no fluff, just results," "unlike other apps," "finally, a tracker that," "say goodbye to spreadsheets." Each of those spends the user's attention on a strawman. Spend it on the feature.
+Words: delve, tapestry, realm, robust, seamless, holistic, pivotal, crucial, testament, multifaceted, intricate, vibrant, profound, synergy, paradigm, plethora, myriad, journey (unless an actual trip), ecosystem and landscape (when they mean a field or an industry).
 
-## The banned list
+Verb cosplay: leverage, harness, unlock, empower, elevate, foster, embark, navigate, streamline, underscore, showcase. Plain shelf: use, do, make, show, keep, send.
 
-Cut these on sight.
+Shapes: the negation pivot and "not because X, but because Y." Staccato triplets. Self-answered rhetorical questions. Hyphenated compound piles. Invented labels. Throat-clearing. Magic adverbs (quietly, deeply, fundamentally). Teacher voice. Bold-label bullets in user-read lists. Endings that announce themselves or repeat the page.
 
-Words: delve, tapestry, realm, ecosystem and landscape when they mean a field or an industry, robust, seamless, holistic, pivotal, crucial, testament, multifaceted, intricate, vibrant, profound, synergy, paradigm, plethora, myriad, and journey for anything short of an actual trip. Verbs in cosplay: leverage, harness, unlock, empower, elevate, foster, embark, navigate, streamline, underscore, showcase. The human shelf has use, do, make, show, keep, send. Take from that shelf.
+Em dashes: near zero. A comma does the work. A period does it better.
 
-Shapes: the negation pivot and its causal cousin, "not because X, but because Y." Staccato triplets. Questions the copy asks and then answers itself for drama ("The result? Devastating."). Hyphenated compound piles: ever-evolving, deeply-interconnected, purpose-driven. Invented labels built by gluing an abstract problem noun to a domain word: the productivity paradox, the orchestration gap, workload creep. Throat-clearing: "It's worth noting," "Importantly," "In today's fast-paced world," plus the magic adverbs quietly, deeply, fundamentally. Teacher voice: "Let's unpack this," "Think of it like a highway," "Imagine a world where." Bold-label bullets in a list a user reads. Endings that announce themselves and repeat the page back to you.
+Voice: dry and understated. Specific nouns. Real numbers. Vary sentence length. A line that needs an exclamation point to land has failed. No emoji in product copy unless Sean typed them.
 
-Em dashes get rationed to near zero. A comma does the work. A period does it better. Sean's own documents carry no em dashes. Ours follow his.
+Serious gear: errors, money, and delete actions run plain and exact. State what happened. State what is still true. State what the user does next.
 
-## How the voice sounds
-
-Short sentences sit next to long ones, the way a person types when they know what they mean. Specific nouns. Real numbers. "250 for 18" tells a lifter more than "powerful insights" tells anyone. Contractions go everywhere a mouth would put them.
-
-Dry beats loud. Understatement is the house humor, and a line that needs an exclamation point to land has already failed. Emoji stay out of product copy unless Sean typed them himself.
-
-Light is the default. Serious moments get a different gear: an error that can lose a workout, anything touching money, a button that deletes. There the jokes leave and the copy runs plain and exact. What happened. What is still true. What the user does next. Locked in.
-
-Say it like this:
-
-- "Talk. It types."
-- "Syncs your workouts to your other devices."
-- "That didn't save. Your workout is still on this screen. Try again."
-- "Nothing here yet. Log a workout and it shows up."
-
-## Before shipping
-
-1. Fingerprint: count dash abuse, pivots, banned words, invented labels and other tells above. Four together means rewrite.
-2. Bar test: say it to a friend. Rewrite anything that sounds like a press release.
-3. Swap test: if a competitor can paste it unchanged, add a real detail only this product can claim.
+Tests before copy ships. Fingerprint: four or more tells from the field guide (`Llm-Parody-Persona.md`) in one passage means rewrite. Bar: read it aloud; if a person could not say it to a friend without sounding like a press release, rewrite. Swap: if the sentence fits a competitor's app untouched, rewrite it with a specific only we can claim.
