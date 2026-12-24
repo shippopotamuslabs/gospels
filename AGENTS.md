@@ -5,6 +5,7 @@ Use the consumer's pinned revision and applicable local contracts. Combine match
 | Change | Read |
 |---|---|
 | Policy, ownership, dependencies | [Principles](engineering/principles.md) |
+| Writing or editing code in any language | [Comments](engineering/comments.md) |
 | Outcomes, catches, retries, telemetry | [Failures](engineering/failures.md) |
 | Behavior or tests | [Evidence](engineering/testing.md) |
 | Kotlin code | [Kotlin](kotlin.md) |
